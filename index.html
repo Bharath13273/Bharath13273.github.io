@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio of Gandham Bharath, a Computer Science graduate building AI, Streamlit, Python, SQL, and web projects."
+    />
+    <title>Gandham Bharath | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Gandham Bharath home">
+        <span class="brand-mark">GB</span>
+        <span>Bharath</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Primary navigation" data-nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="Portfolio introduction">
+        <canvas id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="hero-shade" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="eyebrow">Python developer - AI application builder - CSE graduate</p>
+          <h1>Gandham Bharath</h1>
+          <p class="hero-copy">
+            I build practical AI and web applications with Python, Streamlit, SQL, and clean interfaces,
+            including healthcare chatbots and speech-assistive systems for real users.
+          </p>
+
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn secondary" href="assets/Bharath_Gandham_Resume.pdf" download>Download Resume</a>
+          </div>
+
+          <dl class="hero-stats" aria-label="Portfolio highlights">
+            <div>
+              <dt>3</dt>
+              <dd>Featured projects</dd>
+            </div>
+            <div>
+              <dt>4</dt>
+              <dd>Certifications</dd>
+            </div>
+            <div>
+              <dt>2026</dt>
+              <dd>B.Tech CSE</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section intro-section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>Computer Science graduate focused on useful AI software.</h2>
+        </div>
+        <div class="intro-grid">
+          <article class="about-panel">
+            <p>
+              I am a Computer Science graduate from SRM IST, Chennai, with hands-on experience building
+              end-to-end Python applications using Streamlit, SQLite, MySQL, REST APIs, and AI services.
+              My work focuses on solving everyday problems with clear workflows, reliable data handling,
+              and accessible user experiences.
+            </p>
+            <p>
+              My strongest areas are Python programming, database design, API integration, and building
+              interactive AI tools such as medical guidance chatbots and speech-to-speech assistive apps.
+            </p>
+          </article>
+
+          <aside class="quick-facts" aria-label="Quick profile facts">
+            <div>
+              <span>Location</span>
+              <strong>Komallapudi, India</strong>
+            </div>
+            <div>
+              <span>Current Focus</span>
+              <strong>AI apps, Python, Streamlit</strong>
+            </div>
+            <div>
+              <span>Languages</span>
+              <strong>English, Telugu, Tamil</strong>
+            </div>
+            <div>
+              <span>Tools</span>
+              <strong>PyCharm, VS Code, Git, GitHub</strong>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-heading compact">
+          <p class="eyebrow">Skills</p>
+          <h2>Technical strengths across programming, frameworks, and databases.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Programming</h3>
+            <ul class="skill-list">
+              <li><span>Python</span><meter min="0" max="5" value="5">5 of 5</meter></li>
+              <li><span>SQL</span><meter min="0" max="5" value="4">4 of 5</meter></li>
+              <li><span>HTML/CSS</span><meter min="0" max="5" value="3">3 of 5</meter></li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Frameworks and AI</h3>
+            <ul class="skill-list">
+              <li><span>Streamlit</span><meter min="0" max="5" value="4">4 of 5</meter></li>
+              <li><span>SpeechRecognition</span><meter min="0" max="5" value="3">3 of 5</meter></li>
+              <li><span>gTTS</span><meter min="0" max="5" value="3">3 of 5</meter></li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Databases and Concepts</h3>
+            <ul class="tag-list">
+              <li>SQLite</li>
+              <li>MySQL</li>
+              <li>Data Structures</li>
+              <li>Algorithms</li>
+              <li>OOP</li>
+              <li>API Integration</li>
+              <li>ML Fundamentals</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work from AI, healthcare, and responsive web development.</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card accent-teal">
+            <div class="project-topline">
+              <span>AI Assistive App</span>
+              <span>Python</span>
+            </div>
+            <h3>AI Hearing Companion for Elderly</h3>
+            <p>
+              Speech-assistive Streamlit app that rephrases spoken content for elderly users with
+              hearing difficulties, then returns clearer audio output.
+            </p>
+            <ul>
+              <li>Built real-time voice input, processing, and playback flow.</li>
+              <li>Integrated Google Vertex AI SDK for natural language rephrasing.</li>
+              <li>Used SpeechRecognition and gTTS for a speech-to-speech pipeline.</li>
+            </ul>
+            <p class="stack">Python / Streamlit / Vertex AI SDK / SpeechRecognition / gTTS</p>
+          </article>
+
+          <article class="project-card accent-coral">
+            <div class="project-topline">
+              <span>Healthcare AI</span>
+              <span>SQLite</span>
+            </div>
+            <h3>Medical AI Chatbot</h3>
+            <p>
+              AI healthcare chatbot for symptom-based interaction, first-aid guidance, and API-enriched
+              responses with stored session history.
+            </p>
+            <ul>
+              <li>Created conversational flow for medical guidance use cases.</li>
+              <li>Implemented SQLite session handling for query storage.</li>
+              <li>Integrated external REST APIs to strengthen chatbot responses.</li>
+            </ul>
+            <p class="stack">Python / Streamlit / SQLite / REST APIs</p>
+          </article>
+
+          <article class="project-card accent-gold">
+            <div class="project-topline">
+              <span>Responsive Website</span>
+              <span>HTML/CSS</span>
+            </div>
+            <h3>Wiki Garage Website</h3>
+            <p>
+              Responsive website presenting bike models, brands, and technical specifications with a
+              structured navigation experience.
+            </p>
+            <ul>
+              <li>Designed mobile-compatible pages for bike information.</li>
+              <li>Organized brand and model details into readable sections.</li>
+              <li>Focused on clean layout, navigation, and technical data display.</li>
+            </ul>
+            <p class="stack">HTML / CSS</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section experience-section" id="education">
+        <div class="section-heading compact">
+          <p class="eyebrow">Education and Certifications</p>
+          <h2>Academic foundation backed by algorithm and programming certifications.</h2>
+        </div>
+
+        <div class="timeline-layout">
+          <div class="timeline" aria-label="Education timeline">
+            <article class="timeline-item">
+              <span>2022 - 2026</span>
+              <h3>B.Tech in Computer Science Engineering</h3>
+              <p>SRM IST, Chennai</p>
+            </article>
+            <article class="timeline-item">
+              <span>2020 - 2022</span>
+              <h3>Higher Secondary, MPC</h3>
+              <p>Tirumala College, Bhimavaram</p>
+            </article>
+            <article class="timeline-item">
+              <span>2019 - 2020</span>
+              <h3>Secondary School</h3>
+              <p>Dr. K.K.R's Gowtham High School</p>
+            </article>
+          </div>
+
+          <div class="certifications" aria-label="Certifications and activities">
+            <article>
+              <h3>Certifications</h3>
+              <ul>
+                <li>Python Programming - GUVI</li>
+                <li>Design and Analysis of Algorithms - NPTEL</li>
+                <li>Fundamentals of Algorithms - NPTEL</li>
+                <li>Machine Learning Algorithms - NPTEL</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Extra-Curricular</h3>
+              <p>
+                Volunteer at Green Voice Global, contributing to environmental awareness, social
+                initiatives, and sustainability activities.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-content">
+          <p class="eyebrow">Contact</p>
+          <h2>Open to software, Python, AI application, and web development opportunities.</h2>
+          <div class="contact-actions">
+            <a class="btn primary" href="mailto:bharathgandham563@gmail.com">Email Me</a>
+            <a class="btn secondary" href="tel:+919030281889">Call</a>
+            <a class="btn secondary" href="https://github.com/Bharath13273" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Gandham Bharath</p>
+      <a href="mailto:bharathgandham563@gmail.com">bharathgandham563@gmail.com</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
